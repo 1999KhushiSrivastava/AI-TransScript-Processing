@@ -1,0 +1,5 @@
+Teacher: We’ll practice describing your family. How many people are in your family?
+Student: In my family have five people.
+Teacher: Correction: “There are five people in my family.”
+Student: My father is engineer and my mother is teacher.
+Teacher: Careful: “My father is an engineer and my mother is a teacher.”

@@ -1,0 +1,7 @@
+Teacher: Today we’ll practice travel vocabulary. Have you ever traveled to another city?
+Student: Yes, last year I go to Delhi.
+Teacher: Correction: “Last year I went to Delhi.”
+Student: I stay there for three day.
+Teacher: Careful! “I stayed there for three days.”
+Student: The hotel was very comfort.
+Teacher: Better: “The hotel was very comfortable.”

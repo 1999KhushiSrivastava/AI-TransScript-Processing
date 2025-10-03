@@ -1,0 +1,7 @@
+Teacher: Let’s describe yesterday. What did you do?
+Student: Yesterday I go to market with my friend.
+Teacher: Correction: “Yesterday I went to the market with my friend.”
+Student: We buy fruits and vegetable.
+Teacher: Correct form: “We bought fruits and vegetables.”
+Student: Then we cooking dinner.
+Teacher: It should be: “Then we cooked dinner.”

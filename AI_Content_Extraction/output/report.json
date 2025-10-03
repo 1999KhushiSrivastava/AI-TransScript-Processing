@@ -1,0 +1,71 @@
+{
+  "timestamp": "2025-10-03T13:11:27.524Z",
+  "model": "gemini-1.5-flash",
+  "provider": "Google Gemini",
+  "totalLessons": 5,
+  "summary": [
+    {
+      "lesson": 1,
+      "stats": {
+        "vocabulary": 5,
+        "sentences": 4,
+        "mistakes": 0
+      },
+      "validationStatus": "PASS",
+      "totalExercises": 9
+    },
+    {
+      "lesson": 2,
+      "stats": {
+        "vocabulary": 5,
+        "sentences": 3,
+        "mistakes": 0
+      },
+      "validationStatus": "PASS",
+      "totalExercises": 10
+    },
+    {
+      "lesson": 3,
+      "stats": {
+        "vocabulary": 5,
+        "sentences": 3,
+        "mistakes": 0
+      },
+      "validationStatus": "PASS",
+      "totalExercises": 8
+    },
+    {
+      "lesson": 4,
+      "stats": {
+        "vocabulary": 5,
+        "sentences": 4,
+        "mistakes": 0
+      },
+      "validationStatus": "PASS",
+      "totalExercises": 8
+    },
+    {
+      "lesson": 5,
+      "stats": {
+        "vocabulary": 5,
+        "sentences": 4,
+        "mistakes": 0
+      },
+      "validationStatus": "PASS",
+      "totalExercises": 7
+    }
+  ],
+  "methodology": {
+    "itemSelection": "Gemini AI analyzes transcripts for frequency, context relevance, and learning value",
+    "distractorGeneration": "Gemini generates semantically similar but contextually incorrect options",
+    "mistakeIdentification": "AI-powered analysis of student utterances with pattern matching fallback",
+    "deduplication": "Hash-based tracking with case-insensitive comparison",
+    "qualityChecks": [
+      "Typo detection in correct answers",
+      "Duplicate checking across exercises",
+      "Distractor validation (not equal to answer)",
+      "Quantity verification (8-12 items per lesson)",
+      "JSON parsing validation with fallbacks"
+    ]
+  }
+}

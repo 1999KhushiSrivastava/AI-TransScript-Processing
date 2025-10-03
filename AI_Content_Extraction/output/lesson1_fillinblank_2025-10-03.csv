@@ -1,0 +1,4 @@
+Sentence,Answer,Distractor1,Distractor2,Distractor3,Hint
+"Today we will practice daily routines. What time do you wake up?","routines.","Today","practice","daily","Hint: starts with "r""
+"Good try! The ______ sentence is “I wake up at 7 AM.”","correct","Today","practice","daily","Hint: starts with "c""
+"Nice. What do you usually eat?","Nice.","Today","practice","daily","Hint: starts with "N""

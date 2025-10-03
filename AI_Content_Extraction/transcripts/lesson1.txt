@@ -1,0 +1,7 @@
+Teacher: Today we will practice daily routines. What time do you wake up?
+Student: I waking up at 7 AM.
+Teacher: Good try! The correct sentence is “I wake up at 7 AM.”
+Student: Then I brush my teeth and eat breakfast.
+Teacher: Nice. What do you usually eat?
+Student: I eats bread and egg.
+Teacher: Careful! “I eat bread and eggs.”

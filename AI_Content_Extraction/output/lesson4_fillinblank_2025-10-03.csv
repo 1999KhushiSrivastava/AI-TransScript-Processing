@@ -1,0 +1,4 @@
+Sentence,Answer,Distractor1,Distractor2,Distractor3,Hint
+"Let’s describe yesterday. ______ did you do?","What","Let’s","describe","yesterday.","Hint: starts with "W""
+"Correction: “Yesterday I went to the market ______ my friend.”","with","Let’s","describe","yesterday.","Hint: starts with "w""
+"______ form: “We bought fruits and vegetables.”","Correct","Let’s","describe","yesterday.","Hint: starts with "C""

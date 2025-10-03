@@ -1,0 +1,4 @@
+Sentence,Answer,Distractor1,Distractor2,Distractor3,Hint
+"We’ll ______ describing your family. How many people are in your family?","practice","We’ll","describing","family.","Hint: starts with "p""
+"Correction: “There are five ______ in my family.”","people","We’ll","practice","describing","Hint: starts with "p""
+"Careful: “My ______ is an engineer and my mother is a teacher.”","father","We’ll","practice","describing","Hint: starts with "f""
